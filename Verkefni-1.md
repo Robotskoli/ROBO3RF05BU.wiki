@@ -1,4 +1,4 @@
-# Verkefni1 15%
+# Verkefni 1 15%
 Markmið þessa verkefnis er að kynna ykkur allan vél og hugbúnað sem notaður er við smíði vex-keppnisvélmennis.
 Uppsetning á hugbúnaði setja saman og keyra. Samsetning er stór hluti af verkefninu , vandið vel samsetningu því hæfni og geta vélmennis ræðst af því hve vel tekst til. Ef ykkur líst ekki vel á vélmenni sem þið fáið afhent takið þá hluti sem ekki eru góðir og setjið aftur saman, eða jafnvel byggið upp aftur frá grunni. V5 pro umhverfið er mjög svipað og visiual studio enda byggt á því en það sem þið fáið umfram vs er meiri stuðningur / hjálp og kóðasöfn (Class library).
 Öll verkefni verða unnin í hóp þ.e þið verið 3 saman , eitt af ykkur býr til repo og gerir hina að collabriator sem og mig "eirben". Munið að skipta með ykkur verkum þannig að allir legga sitt af mörku, skiptast á að forrita og setja inn gögn á repo.
