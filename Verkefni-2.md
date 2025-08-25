@@ -4,13 +4,13 @@
 Markmið þessa verkefnis er að gera lab **macanical advantage** [hér](https://education.vex.com/stemlabs/v5/stem-labs/mechanical-advantage/the-completed-look-of-the-build) þar sem þið lærið á gíra. Hannið og smíðið lyftibúnað með gírum sýnið alla útreikninga á gírhlutföllum sem þarf til að lyfta 1kg þegar því er lokið verður keppni milli nemenda um hver lyftir mest, þið megið nota 1-2 mótora.
 Það sem gera þarf:
 
-* Búa til repo fyrir verkefni
+* Búa til möppu fyrir verkefni
 * Mynd af ykkar lyftibúnaði
 * Sýna útreikninga
 * Gera video
 
 *Vægi þátta*
-1. repo 10 stig
+1. mappa og útlit innihalds 10 stig
 1. mynd af lyftubúnaði 5 stig
 1. myndband af virkni 50 stig
 1. Gera lab 20 stig
