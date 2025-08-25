@@ -6,6 +6,7 @@ Markmið þessa verkefnis er að gera lab **macanical advantage** [hér](https:/
 
 * lessa um smartmótora https://kb.vex.com/hc/en-us/articles/360060929971-Understanding-V5-Smart-Motors. 
 * lesa um mótor groups https://api.vex.com/v5/home/cpp/MotorGroup.html
+* lesa um gíra og hlutföll https://kb.vex.com/hc/en-us/articles/360035590932-Using-Gear-Ratios-with-the-V5-Motor
 
 * Búa til möppu fyrir verkefni
 * Mynd af ykkar lyftibúnaði
