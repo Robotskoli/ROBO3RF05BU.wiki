@@ -1,7 +1,7 @@
 **Verkefni 2 15%**
 
  ---
-Markmið þessa verkefnis er að gera lab **macanical advantage** [hér](https://education.vex.com/stemlabs/v5/stem-labs/mechanical-advantage/the-completed-look-of-the-build) þar sem þið lærið á gíra. Hannið og smíðið lyftibúnað með gírum sýnið alla útreikninga á gírhlutföllum sem þarf til að lyfta 10 kg þegar því er lokið verður keppni milli nemenda um hver lyftir mest, þið megið nota 1-2 mótora.
+Markmið þessa verkefnis er að gera lab **macanical advantage** [hér](https://education.vex.com/stemlabs/v5/stem-labs/mechanical-advantage/the-completed-look-of-the-build) þar sem þið lærið á gíra. Hannið og smíðið lyftibúnað með gírum sýnið alla útreikninga á gírhlutföllum sem þarf til að lyfta 10 kg þegar því er lokið verður keppni milli nemenda um hver lyftir mest, Sýnið hitastig mótors, straum og tork á skjá. Þið megið nota 1-2 mótora.
 Það sem gera þarf:
 
 * lessa um smartmótora https://kb.vex.com/hc/en-us/articles/360060929971-Understanding-V5-Smart-Motors. 
