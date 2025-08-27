@@ -17,7 +17,8 @@ Markmið þessa verkefnis er að gera lab **macanical advantage** [hér](https:/
 *Vægi þátta*
 1. mappa og útlit innihalds 10 stig
 1. mynd af lyftubúnaði 5 stig
-1. myndband af virkni 50 stig
+1. myndband af virkni 35 stig
+1. Kóði 15 stig
 1. Gera lab 20 stig
 1. Hönnun og samsetning 25 stig
 
