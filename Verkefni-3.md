@@ -3,6 +3,7 @@ Lesefni:
 * https://www.w3schools.com/cpp/cpp_arrays.asp
 * https://www.w3schools.com/cpp/cpp_list.asp
 * https://www.w3schools.com/cpp/cpp_vectors.asp
+* AI vision sensor https://kb.vex.com/hc/en-us/articles/24616769643924-Coding-with-the-AI-Vision-Sensor-in-VEXcode-V5-C
 ### 1.hluti 25 stig
 Setja upp GPS og stilla, fylgið þessum leiðbeiningum [Leiðbeiningar](https://kb.vex.com/hc/en-us/articles/360061932711-Using-the-V5-GPS-Sensor)
 
