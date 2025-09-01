@@ -28,3 +28,6 @@ Skoðið vel þetta efni hér um Vex klasasafnið: [Vex Klasasafn](https://api.v
 
 ## Vélbúnaður, rafbúnaður tækniupplýsingar
 [Tækniupplýsingar](https://kb.vex.com/hc/en-us/categories/360002333191-V5?sc=get-started)
+
+## Lyftibúnaður
+https://kb.vex.com/hc/en-us/articles/360037389012-Building-V5-Robot-Arms
