@@ -4,6 +4,7 @@ Lesefni:
 * https://www.w3schools.com/cpp/cpp_list.asp
 * https://www.w3schools.com/cpp/cpp_vectors.asp
 * https://www.w3schools.com/cpp/cpp_deque.asp
+* https://www.w3schools.com/cpp/cpp_maps.asp
 * AI vision sensor 
 https://kb.vex.com/hc/en-us/articles/24616769643924-Coding-with-the-AI-Vision-Sensor-in-VEXcode-V5-C
 ### 1.hluti 25 stig
