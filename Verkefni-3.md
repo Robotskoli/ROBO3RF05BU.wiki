@@ -16,6 +16,7 @@ Sýnið kennara að allt virkar
 Búið til array eða lista sem geymir 6 hnit sem vélmennið ekur eftir , þið ráðið hvaða hnit þið setjið inn.
 
 ### 3.hluti 50 stig
+### krækja í vefútgáfu af Vex V5 til að stilla AI vision https://codev5.vex.com/
 Búið til array eða lista sem geymir 6 hnit, 30 cm frá hverju hniti er teningur með ýmist rauðum, grænum eða bláum lit.
 Vélmennið skynjar lit þegar hann finnur grænan á það að lyfta því og fara með á upphafs hnit.
 
