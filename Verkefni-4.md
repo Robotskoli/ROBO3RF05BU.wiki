@@ -9,7 +9,7 @@ Vélmenni má vera þar sem þið veljið í upphafi :-)
 
 ## skil
 
-1. Gera sauðakóða áður en þið byrjið að kóða
+1. Gera sauðakóða eða flæðirit áður en þið byrjið að kóða og skilið
 1. Skila video
 1. Skila kóða
 
